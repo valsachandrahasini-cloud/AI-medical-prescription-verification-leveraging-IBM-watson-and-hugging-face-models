@@ -1,0 +1,4 @@
+drug_name,rxnorm_id,common_dosage_mg,age_adjustments,interactions,alternatives,notes
+Aspirin,12345,75-325,"{0-1: 10, 1-12: 50, 13-99: 75}","Ibuprofen;Warfarin","Paracetamol","Watch children — Reye's syndrome"
+Warfarin,67890,2-5,"{0-12: null, 13-99: 2-5}","Aspirin;Amiodarone","Apixaban","Narrow therapeutic index"
+Paracetamol,11111,325-1000,"{0-1: 10, 1-12: 15, 13-99: 500-1000}","None","Ibuprofen","Liver safety at high dose"

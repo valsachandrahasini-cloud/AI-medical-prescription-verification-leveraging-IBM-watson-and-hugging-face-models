@@ -1,0 +1,24 @@
+fastapi
+uvicorn[standard]
+pydantic
+transformers
+torch
+sentencepiece
+streamlit
+pandas
+python-dotenv
+requests
+uvicorn
+scikit-learn
+pytest
+python-multipart
+gunicorn
+sqlalchemy
+
+
+tqdm
+
+
+# Optional (if using huggingface_hub / accelerate for large models)
+huggingface_hub
+accelerate
